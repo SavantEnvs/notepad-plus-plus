@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: lexer-udl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lexer-udl/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lexer_udl
+    libfuzzer: true
+    timeout: 10

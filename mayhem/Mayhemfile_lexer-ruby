@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: lexer-ruby
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lexer-ruby/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lexer_ruby
+    libfuzzer: true
+    timeout: 10

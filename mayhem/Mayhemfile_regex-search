@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: regex-search
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/regex-search/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_regex_search
+    libfuzzer: true
+    timeout: 10

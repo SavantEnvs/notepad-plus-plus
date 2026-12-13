@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: lexer-bash
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lexer-bash/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lexer_bash
+    libfuzzer: true
+    timeout: 10
