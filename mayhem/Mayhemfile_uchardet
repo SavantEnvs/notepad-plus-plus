@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: uchardet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uchardet/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_uchardet
+    libfuzzer: true
+    timeout: 10

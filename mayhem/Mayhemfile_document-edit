@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: document-edit
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/document-edit/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_document_edit
+    libfuzzer: true
+    timeout: 10

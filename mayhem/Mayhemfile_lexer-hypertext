@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: lexer-hypertext
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lexer-hypertext/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lexer_hypertext
+    libfuzzer: true
+    timeout: 10

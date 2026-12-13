@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE note [<!ENTITY a "b">]>
+<NotepadPlus>
+  <!-- comment -->
+  <GUIConfigs a="1" b='2'>
+    <![CDATA[ raw <data> ]]>
+    <GUIConfig name="x">&a;</GUIConfig>
+  </GUIConfigs>
+  <script>var x = 1 < 2;</script>
+</NotepadPlus>

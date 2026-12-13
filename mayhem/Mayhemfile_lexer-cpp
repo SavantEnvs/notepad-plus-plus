@@ -1,0 +1,9 @@
+project: savantenvs/notepad-plus-plus
+target: lexer-cpp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lexer-cpp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lexer_cpp
+    libfuzzer: true
+    timeout: 10
